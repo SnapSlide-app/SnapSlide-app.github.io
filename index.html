@@ -1,23 +1,116 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ja">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SnapGlide Legal</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SnapGlide - サポート</title>
+<meta name="description" content="SnapGlide は、お気に入りの写真をスライドパズル（15パズル）にして遊べる iOS アプリです。空きマスの隣をタップするだけで、マスがスルッと滑り込みます。">
+<link rel="icon" href="app-icon.png">
 <style>
-  body { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", sans-serif; max-width: 540px; margin: 80px auto; padding: 0 20px; line-height: 1.7; color: #222; text-align: center; }
-  h1 { color: #0D9488; }
-  ul { list-style: none; padding: 0; }
-  li { margin: 12px 0; }
-  a { color: #0D9488; text-decoration: none; font-size: 18px; }
-  a:hover { text-decoration: underline; }
+:root{
+  --bg:#F6F4EF; --card:#FFFFFF; --ink:#24222B; --sub:#7F7A72; --accent:#0B8177;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#17161C; --card:#24222D; --ink:#F2EFE8; --sub:#A6A1B0; --accent:#0E9D91; }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans",sans-serif;line-height:1.7}
+.wrap{max-width:720px;margin:0 auto;padding:48px 20px}
+.logo{display:flex;align-items:center;gap:14px}
+.logo h1{margin:0;font-size:34px;font-weight:800;line-height:1.3}
+.tagline{color:var(--sub);font-weight:600;margin-top:4px}
+.mark{flex:none;width:56px;height:56px;border-radius:13px}
+.lang-link{margin-top:14px;font-size:14px}
+.card{background:var(--card);border-radius:22px;padding:24px 28px;margin-top:24px;box-shadow:0 3px 12px rgba(40,30,20,.08)}
+h2{font-size:20px;margin:0 0 10px}
+.section-lang{font-size:24px;margin:56px 0 0}
+ul{padding-left:20px;margin:8px 0}
+li+li{margin-top:6px}
+a{color:var(--accent);font-weight:700;word-break:break-all}
+footer{color:var(--sub);font-size:13px;margin-top:40px;text-align:center}
 </style>
 </head>
 <body>
-<h1>SnapGlide</h1>
-<ul>
-  <li><a href="privacy-policy.html">プライバシーポリシー / Privacy Policy</a></li>
-  <li><a href="terms.html">利用規約 / Terms of Service</a></li>
-</ul>
+<div class="wrap">
+  <div class="logo">
+    <img class="mark" src="app-icon.png" width="56" height="56" alt="">
+    <div>
+      <h1>SnapGlide</h1>
+      <div class="tagline">写真が、スライドパズルに。</div>
+    </div>
+  </div>
+  <div class="lang-link"><a href="#en" lang="en">English</a></div>
+
+  <div class="card">
+    <h2>SnapGlide について</h2>
+    <p>SnapGlide は、お気に入りの写真をスライドパズル（15パズル）にして遊べる iOS アプリです。空きマスの隣をタップするだけで、マスがスルッと滑り込みます。</p>
+    <ul>
+      <li><strong>自分の写真でパズル</strong> — 写真を選ぶか撮るだけで、すぐにパズルが始まります</li>
+      <li><strong>3段階の難易度</strong> — 3×3・4×4・5×5 から選べます</li>
+      <li><strong>デイリーチャレンジ</strong> — 毎日1問。同じ日付なら、誰でも同じ盤面に挑戦します</li>
+      <li><strong>遊びやすい補助機能</strong> — 一手戻す、最適手ヒント、番号表示（補助モード）</li>
+    </ul>
+    <p>20種類のプリセット写真は最初から無料で遊べます。</p>
+  </div>
+
+  <div class="card">
+    <h2>サポート</h2>
+    <p>不具合のご報告・ご要望・ご質問は、下記メールアドレスまでお気軽にご連絡ください。</p>
+    <p><a href="mailto:app.info.kn@gmail.com?subject=SnapGlide%20%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B">app.info.kn@gmail.com</a></p>
+    <p>よくある質問:</p>
+    <ul>
+      <li><strong>購入を復元するには？</strong> — ホーム画面右上の王冠ボタンから購入画面を開き、「購入を復元」をタップしてください。</li>
+      <li><strong>Pro はサブスクリプションですか？</strong> — 月額プラン・年額プラン（どちらも7日間の無料トライアル付きの自動更新サブスクリプション）と、自動更新のない買い切りの3種類からお選びいただけます。サブスクリプションは Apple ID のアカウント設定からいつでも管理・解約できます。</li>
+      <li><strong>デイリーチャレンジはいつ変わりますか？</strong> — 端末の日付で、毎日0時に新しい問題に切り替わります。デイリーは 4×4 で、同じ日付なら誰でも同じ盤面です。</li>
+      <li><strong>写真はどこかに送られますか？</strong> — いいえ。写真とパズルのデータは端末内に保存され、外部のサーバーには送信されません。</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>プライバシー</h2>
+    <ul>
+      <li><a href="privacy-policy.html">プライバシーポリシー</a></li>
+      <li><a href="terms.html">利用規約</a></li>
+    </ul>
+  </div>
+
+  <h2 class="section-lang" id="en" lang="en">English</h2>
+  <div lang="en">
+  <div class="card">
+    <h2>About SnapGlide</h2>
+    <p>SnapGlide turns your favorite photos into 15-style slide puzzles. Just tap a tile next to the empty space and it glides into place.</p>
+    <ul>
+      <li><strong>Your own photos</strong> — Pick or snap a photo and your puzzle is ready in seconds</li>
+      <li><strong>3 difficulty levels</strong> — Choose 3×3, 4×4, or 5×5</li>
+      <li><strong>Daily Challenge</strong> — A new puzzle every day, the same board for everyone on the same date</li>
+      <li><strong>Helpful assists</strong> — Undo, optimal-move hints, and a number overlay (Assist mode)</li>
+    </ul>
+    <p>20 preset photos are included free.</p>
+  </div>
+
+  <div class="card">
+    <h2>Support</h2>
+    <p>For bug reports, feature requests or questions, please email us at the address below.</p>
+    <p><a href="mailto:app.info.kn@gmail.com?subject=SnapGlide%20inquiry">app.info.kn@gmail.com</a></p>
+    <p>FAQ:</p>
+    <ul>
+      <li><strong>How do I restore my purchase?</strong> — Tap the crown button at the top right of the home screen to open the purchase screen, then tap “Restore purchases”.</li>
+      <li><strong>Is Pro a subscription?</strong> — You can choose Monthly or Yearly (auto-renewing subscriptions, each with a 7-day free trial) or Lifetime, a one-time purchase that never renews. You can manage or cancel subscriptions anytime in your Apple ID account settings.</li>
+      <li><strong>When does the Daily Challenge change?</strong> — A new challenge starts at midnight, based on your device&#x27;s date. It&#x27;s a 4×4 board, and everyone on the same date gets the same one.</li>
+      <li><strong>Are my photos uploaded anywhere?</strong> — No. Your photos and puzzle data stay on your device and are never sent to a server.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Privacy</h2>
+    <ul>
+      <li><a href="privacy-policy.html">Privacy Policy</a></li>
+      <li><a href="terms.html">Terms of Service</a></li>
+    </ul>
+  </div>
+  </div>
+
+  <footer>© 2026 Koya Nambo — SnapGlide</footer>
+</div>
 </body>
 </html>
